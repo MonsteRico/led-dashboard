@@ -6,7 +6,7 @@ import { type Image, sharpToUint8Array } from "@/modules/preload/preloadImages";
 import { fonts, images } from "@/modules/preload/preload";
 import Color from "color";
 import sharp from "sharp";
-import { Vibrant } from "node-vibrant/node";
+import { Vibrant } from "@/modules/spotify/sharp-vibrant";
 
 export default class Spotify extends App {
     private spotify: SpotifyApi | null = null;
