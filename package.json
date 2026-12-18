@@ -16,18 +16,26 @@
 		"@types/bun": "^1.2.20",
 		"@types/color": "^3.0.6",
 		"@types/luxon": "^3.4.2",
+		"@vibrant/core": "^4.0.4",
+		"@vibrant/generator-default": "^4.0.4",
+		"@vibrant/image": "^4.0.4",
+		"@vibrant/quantizer-mmcq": "^4.0.4",
 		"color": "^4.2.3",
-		"glob": "^10.4.1",
+		"glob": "^15.0.8",
 		"i2c": "^0.2.5",
 		"luxon": "^3.4.4",
-		"node-gyp": "^10.1.0",
-		"node-vibrant": "^4.0.3",
+		"node-gyp": "^13.2.0",
 		"openmeteo": "^1.1.4",
 		"prettier": "^3.3.2",
 		"rpi-led-matrix": "^1.15.0",
-		"sharp": "^0.33.4",
-		"tsx": "^4.11.0",
-		"zod": "^3.23.8"
+		"sharp": "^0.35.6",
+		"tsx": "^4.23.16",
+		"zod": "^4.6.7"
+	},
+	"overrides": {
+		"diff": "^4.0.4",
+		"semver": "^7.8.6",
+		"underscore": "^1.13.8"
 	},
 	"trustedDependencies": [
 		"rpi-led-matrix",
